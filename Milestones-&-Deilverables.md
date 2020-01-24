@@ -5,7 +5,7 @@ Primary goals:
 2. customizable (create alpha, for the constant RH, constant h, constant etc.) legend
 3. Generate specific arrows (appears possible but unclear how just yet).
 
-
+Arrow is cleared through annotate. Careful with default altitude.
 
 
 
