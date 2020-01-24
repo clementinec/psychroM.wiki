@@ -1,7 +1,9 @@
 Adaptation of original Python library published at: https://github.com/azogue/psychrochart, which uses the ASHRAE libraries to calculate the results[1]. 
 
 Primary goals:
-1. Generate customizable 
+1. Generate more customizable figures w.r.t. figure size, dpi, (anything else? can be achieved w/ custom_style?)
+2. customizable (create alpha, for the constant RH, constant h, constant etc.) legend
+3. Generate specific arrows (appears possible but unclear how just yet).
 
 
 
